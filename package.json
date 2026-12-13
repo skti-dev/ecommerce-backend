@@ -1,0 +1,44 @@
+{
+  "name": "ecommerce-backend",
+  "version": "1.0.0",
+  "description": "Simple backend API for ecommerce usage",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "serve": "node index.js",
+    "dev": "nodemon index.js && node -r dotenv/config index.js",
+    "build": "gulp"
+  },
+  "keywords": [],
+  "author": "Augusto Seabra",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "crypto": "^1.0.1",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "faz-um-pix": "^2.0.2",
+    "form-data": "^4.0.1",
+    "formidable": "^3.5.2",
+    "fs-extra": "^11.2.0",
+    "googleapis": "^140.0.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.4.1",
+    "node-fetch": "^2.7.0",
+    "nodemailer": "^6.9.14",
+    "pixjs": "^2.1.1",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@babel/preset-env": "^7.25.3",
+    "gulp": "^5.0.0",
+    "gulp-babel": "^8.0.0",
+    "gulp-clean": "^0.4.0",
+    "gulp-concat": "^2.6.1",
+    "gulp-uglify": "^3.0.2",
+    "mkdirp": "^3.0.1",
+    "nodemon": "^3.1.3"
+  }
+}

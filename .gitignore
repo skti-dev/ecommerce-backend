@@ -1,0 +1,11 @@
+node_modules
+dist
+.env
+.vercel
+ecommerce-ed25519.pem
+.xxx
+ecommerce-428723-1e31b2bded8f.json
+ecommerce.pem
+ecosystem.config.js
+.api
+logs
